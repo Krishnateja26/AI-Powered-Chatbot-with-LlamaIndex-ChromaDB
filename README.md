@@ -145,7 +145,7 @@ This project demonstrates how to build a Reddit FAQ-focused chatbot with LLM-bas
 
 ## 📧 Contact
 
-If you'd like help extending this project or integrating it into your app, feel free to reach out at cnaidu402@gmail.com. Please give credits too. 
+If you'd like help extending this project or integrating it into your app, feel free to reach out at mura20004@gmail.com. Please give credits too. 
 
 ---
 
